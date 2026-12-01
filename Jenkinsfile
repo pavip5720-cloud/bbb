@@ -4,6 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = 'pavithra1620/jenkins-demo'
         DOCKER_CREDENTIALS = 'dockerhub-credentials'
+        DOCKER_CMD= '"C:\Users\darsh\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe"'
     }
 
     stages {
