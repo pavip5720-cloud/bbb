@@ -19,7 +19,7 @@ pipeline {
         stage('Build Application') {
             steps {
                 echo 'Building the application...'
-                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t pavithra1620/demobook:latest'
+                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t pavithra1620/demobook:latest .'
             }
         }
 
