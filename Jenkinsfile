@@ -21,7 +21,7 @@ pipeline {
             steps {
                 echo 'Building Docker image...'
 
-                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t pavithra1620/demobook:latest .'
+                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t pavithra1620/exp5:latest .'
             }
         }
 
@@ -29,7 +29,7 @@ pipeline {
             steps {
                 echo 'Pushing Docker image...'
 
-                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push pavithra1620/demobook:latest'
+                bat '"C:/Users/darsh/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" push pavithra1620/exp5:latest'
             }
         }
     }
